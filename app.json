@@ -19,12 +19,12 @@
       "value": ""
     },
     "API_ID": {
-      "description": "Your API_ID from my.telegram.org, required for Pyrogram.",
+      "description": "37460289",
       "required": true,
       "value": ""
     },
     "API_HASH": {
-      "description": "Your API_HASH from my.telegram.org, required for Pyrogram.",
+      "description": "e6d5237e484e944e86c3604f97c11542",
       "required": true,
       "value": ""
     },
