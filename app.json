@@ -1,5 +1,5 @@
 {
-  "name": "Gojo_Satoru",
+  "name": "BOTH_SIDE_BOT",
   "description": "Gojo is a Telegram Group management bot made using Pyrogram and Python, which makes it modern and faster than most of the Telegram chat managers.",
   "logo": "https://te.legra.ph/file/633bd27c1607fe98920b6.jpg",
   "keywords": [
@@ -16,7 +16,7 @@
     "BOT_TOKEN": {
       "description": "Your Telegram bot token, obtained from @BotFather.",
       "required": true,
-      "value": ""
+      "value": "9111343920:AAHGRu6KK7lo5vVnFI4hMM-4oQa1VfGPoZg"
     },
     "API_ID": {
       "description": "37460289",
@@ -41,7 +41,7 @@
     "OWNER_ID": {
       "description": "Your Telegram user ID as an integer.",
       "required": false,
-      "value": "1344569458"
+      "value": "8809385256"
     },
     "SUPPORT_GROUP": {
       "description": "Your Telegram support group username for user assistance.",
