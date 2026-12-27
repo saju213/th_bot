@@ -21,12 +21,12 @@
     "API_ID": {
       "description": "37460289",
       "required": true,
-      "value": ""
+      "value": "37460289"
     },
     "API_HASH": {
       "description": "e6d5237e484e944e86c3604f97c11542",
       "required": true,
-      "value": ""
+      "value": "e6d5237e484e944e86c3604f97c11542"
     },
     "DB_URI": {
       "description": "Your MongoDB connection string.",
