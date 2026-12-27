@@ -56,7 +56,7 @@
     "PREFIX_HANDLER": {
       "description": "Prefix(es) for bot commands, separated by space (e.g., '/ ! $').",
       "required": false,
-      "value": "/ ! $"
+      "value": "/ ! ."
     },
     "DEV_USERS": {
       "description": "Space-separated list of user IDs for bot developers.",
